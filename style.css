@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 Arial,sans-serif;background:#f3f6fa;color:#1d2733}
+header{background:#1f4e79;color:#fff;padding:12px 24px;display:flex;justify-content:space-between;align-items:center}h1{margin:0;font-size:20px}small{opacity:.8}
+nav{background:#fff;border-bottom:1px solid #d5dde6;padding:0 16px;display:flex;gap:4px;flex-wrap:wrap}nav button{border:0;background:none;padding:12px 16px;cursor:pointer;border-bottom:3px solid transparent;font-size:14px}nav button.on{border-color:#1f4e79;font-weight:700;color:#1f4e79}
+main{max-width:1100px;margin:20px auto;padding:0 16px}.card{background:#fff;border:1px solid #d5dde6;border-radius:8px;padding:18px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}label{display:block;font-weight:700;font-size:12px;margin-bottom:3px}
+select,input{width:100%;padding:8px;border:1px solid #b9c4d0;border-radius:5px;font-size:14px}button.b{background:#1f4e79;color:#fff;border:0;padding:9px 16px;border-radius:5px;cursor:pointer;font-size:14px}button.b.g{background:#2e7d32}button.b.r{background:#c62828}button.b.l{background:#e6ecf2;color:#1d2733}button:disabled{opacity:.5}
+table{width:100%;border-collapse:collapse}th,td{padding:7px 9px;border-bottom:1px solid #e3e9ef;text-align:left}th{background:#eef2f7;font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:12px 0}.stat{border-radius:8px;padding:10px;text-align:center;background:#eef2f7}.stat b{display:block;font-size:24px}.stat.ok{background:#e1f3e3}.stat.er{background:#fde4e4}.stat.wa{background:#fff3d6}
+.msg{padding:10px;border-radius:6px;margin:10px 0}.msg.er{background:#fde4e4;color:#8a1c1c}.msg.ok{background:#e1f3e3;color:#1b5e20}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
+.tag{padding:2px 8px;border-radius:10px;font-size:12px;background:#eef2f7}.tag.approved{background:#c8e6c9}.tag.pending{background:#ffe9a8}.tag.rejected,.tag.invalid{background:#ffcdd2}
+.login{max-width:360px;margin:60px auto}@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
